@@ -4,7 +4,7 @@ Shazam-like audio identification system for the EE200 Signals, Systems & Network
 
 ## Acknowledgements
 
-Special thanks to **[Samyak Yadav](https://github.com/ysamyak2050-hash)** for their valuable help with code implementation, debugging, and development of this project.
+Special thanks to my co-author, **[Samyak Yadav](https://github.com/ysamyak2050-hash)**, for his valuable contributions to code implementation, debugging, and project development.
 
 ## Project Structure
 
